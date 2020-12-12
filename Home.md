@@ -1,4 +1,4 @@
-## 🔗 Base URL : 
+## 🔗 `ec2-3-35-251-129.ap-northeast-2.compute.amazonaws.com:3000`
 
 
 ### 💰 /api/plan

@@ -90,7 +90,7 @@ Content-Type: application/json
 ```
 
 - categoryIdx: 카테고리 번호, (INTEGER)
-- budgent: 카테고리별 예산, (INTEGER)
+- budget: 카테고리별 예산, (INTEGER)
 - balance: 남은 예산, (INTEGER)
 - categoryName: 카테고리 이름, (STRING)
 - percent: 퍼센트 (INTEGER)

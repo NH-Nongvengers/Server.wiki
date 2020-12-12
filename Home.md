@@ -19,4 +19,4 @@
 <br/>
 
 ### 💵 /api/payment
-- [결제하기](https://github.com/NH-Nongvengers/Server/wiki/%EA%B2%B0%EC%A0%9C%ED%95%98%EA%B8%B0)
+- [결제하기(클라 통신 🚫)](https://github.com/NH-Nongvengers/Server/wiki/%EA%B2%B0%EC%A0%9C%ED%95%98%EA%B8%B0)

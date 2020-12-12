@@ -32,16 +32,16 @@ Content-Type: application/json
         {
             "categoryIdx": 1,
             "budget": 200000,
-            "balance": 174000,
+            "balance": 154500,
             "categoryName": "식비",
-            "percent": 87
+            "percent": 77
         },
         {
             "categoryIdx": 2,
             "budget": 300000,
             "balance": 198300,
             "categoryName": "쇼핑",
-            "percent": 66.10000000000001
+            "percent": 66
         },
         {
             "categoryIdx": 3,
@@ -55,7 +55,7 @@ Content-Type: application/json
             "budget": 50000,
             "balance": 17100,
             "categoryName": "술",
-            "percent": 34.2
+            "percent": 34
         },
         {
             "categoryIdx": 5,
@@ -69,7 +69,7 @@ Content-Type: application/json
             "budget": 100000,
             "balance": 84600,
             "categoryName": "카페",
-            "percent": 84.6
+            "percent": 84
         },
         {
             "categoryIdx": 7,

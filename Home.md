@@ -2,7 +2,7 @@
 
 
 ### 💰 /api/plan
-- 
+- [이달의 현황(홈뷰)](https://github.com/NH-Nongvengers/Server/wiki/%EC%9D%B4%EB%8B%AC%EC%9D%98-%ED%98%84%ED%99%A9-(%ED%99%88%EB%B7%B0))
 - 
 - 
 - 

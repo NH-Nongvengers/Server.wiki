@@ -6,7 +6,7 @@
 
 ## 📱 관련 뷰
 
-<img width="150" alt="스크린샷 2020-12-12 오후 7 50 45" src="https://images.velog.io/images/dudgns3tp/post/fd9e4ba7-8201-43cd-b0cf-8a6b6d091706/image.png">
+<img width="400" alt="스크린샷 2020-12-12 오후 7 50 45" src="https://images.velog.io/images/dudgns3tp/post/fd9e4ba7-8201-43cd-b0cf-8a6b6d091706/image.png">
 
 
 <br/><br/>

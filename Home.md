@@ -3,7 +3,7 @@
 
 ### 💰 /api/plan
 - [이달의 현황(홈뷰)](https://github.com/NH-Nongvengers/Server/wiki/%EC%9D%B4%EB%8B%AC%EC%9D%98-%ED%98%84%ED%99%A9-(%ED%99%88%EB%B7%B0))
-- 
+- [나는 어떻게 소비를 하고있는가(홈뷰)](https://github.com/NH-Nongvengers/Server/wiki/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EB%B3%84-%EC%86%8C%EB%B9%84-api--%EB%82%98%EB%8A%94-%EB%8F%88%EC%9D%84-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B3%A0-%EC%9E%88%EC%9D%84%EA%B9%8C-(%ED%99%88))
 - 
 - 
 
